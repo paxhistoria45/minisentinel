@@ -1,0 +1,9 @@
+build/
+logs/
+bpf/vmlinux.h
+libbpf-bootstrap/
+minisentinel/
+project/
+*.o
+*.skel.h
+*.tmp
